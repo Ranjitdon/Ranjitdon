@@ -3,6 +3,8 @@
 Software Engineer at **CTGT Innovations**, Pune. I build full-stack web apps and AI-powered tools,
 and I graduated in Computer Engineering from PCCOE (2022–26).
 
+🌱 Open to interesting roles and collaborations: feel free to reach out.
+
 [Portfolio](https://ranjeet-chaudhary-portfolio-showcas.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ranjit-chaudhary-b01a92222/) · [Email](mailto:ranjitchaudhary839@gmail.com)
 
 ### Highlights
