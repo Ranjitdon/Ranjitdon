@@ -1,6 +1,6 @@
 ## Hi, I'm Ranjit 👋
 
-Software Engineer at **CTGT Innovations**, Pune. I build full-stack web apps and AI-powered tools,
+Software Engineer at **CTGT Innovations**, working remotely from Nepal. I build full-stack web apps and AI-powered tools,
 and I graduated in Computer Engineering from PCCOE (2022–26).
 
 🌱 Open to interesting roles and collaborations: feel free to reach out.
