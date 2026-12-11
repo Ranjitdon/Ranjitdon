@@ -5,7 +5,7 @@ and I graduated in Computer Engineering from PCCOE (2022–26).
 
 🌱 Open to interesting roles and collaborations: feel free to reach out.
 
-[Portfolio](https://ranjeet-chaudhary-portfolio-showcas.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ranjit-chaudhary-b01a92222/) · [Email](mailto:ranjitchaudhary839@gmail.com)
+[Portfolio](https://www.chaudharyranjeet.com.np) · [LinkedIn](https://www.linkedin.com/in/ranjit-chaudhary-b01a92222/) · [Email](mailto:ranjitchaudhary839@gmail.com)
 
 ### Highlights
 - 🏆 **Hackmatrix 2025, 1st place**: Eduease, a Google Classroom assistant with automated feedback and live MCQs
@@ -15,7 +15,7 @@ and I graduated in Computer Engineering from PCCOE (2022–26).
 ### Selected work
 | Project | What it is | Built with |
 |---|---|---|
-| [Lakeside portfolio](https://ranjeet-chaudhary-portfolio-showcas.vercel.app) | A scroll-driven pixel-art lake: custom canvas engine, seasons, synthesized sound | React, TypeScript, Canvas, Web Audio |
+| [Lakeside portfolio](https://www.chaudharyranjeet.com.np) | A scroll-driven pixel-art lake: custom canvas engine, seasons, synthesized sound | React, TypeScript, Canvas, Web Audio |
 | [Eduease](https://github.com/Mandipbhattarai/HM0069_AlgoCrew) | Classroom assistant: assignment feedback, attendance, AI quizzes | React, Node, FastAPI, Gemini |
 | [AI Learning Platform](https://github.com/Ranjitdon/AI_Based_Learning_Platform) | Personalized quizzes and lessons for children | React, Express, MongoDB, Gemini |
 | [Finance Buddy](https://github.com/Mandipbhattarai/HM0025_Scorpions) | Personal finance tracker and money-skills guide | JavaScript, Firebase, Dialogflow |
