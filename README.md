@@ -27,4 +27,4 @@ and I graduated in Computer Engineering from PCCOE (2022–26).
 **Data & cloud** MongoDB, Firebase, Supabase, Google Cloud, Vercel, Render
 
 ### Problem solving
-[LeetCode](https://leetcode.com/u/ranjitchaudhary839/) · [Codeforces](https://codeforces.com/profile/ranjitchaudhary839) · [CodeChef](https://www.codechef.com/users/ranjitchaudhar) · [HackerRank](https://www.hackerrank.com/profile/ranjitchaudhary1) · [GeeksforGeeks](https://www.geeksforgeeks.org/user/ranjitchau52ux/)
+[LeetCode](https://leetcode.com/u/ranjitchaudhary839/) · [Codeforces](https://codeforces.com/profile/ranjitchaudhary839) · [CodeChef](https://www.codechef.com/users/ranjitchaudhar) · [HackerRank](https://www.hackerrank.com/profile/ranjitchaudhary1)
