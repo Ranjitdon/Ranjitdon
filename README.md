@@ -12,6 +12,10 @@ and I graduated in Computer Engineering from PCCOE (2022–26).
 - 🥉 **TECHFIESTA 2024, 3rd place** (Education domain, PICT Pune)
 - Hackmatrix 2024 finalist · PCCOE ACM / ACM-W technical team (2023–24)
 
+### Publications (IEEE)
+- **Spam Detection in Text Messages and Emails: A Natural Language Processing Approach**, IEEE ICEI 2026 · [IEEE Xplore](https://ieeexplore.ieee.org/document/11448007)
+- **Evaluating Fuzzy Logic in Migraine Prediction**, IEEE ICAIQSA 2025 · [IEEE Xplore](https://ieeexplore.ieee.org/document/11440667)
+
 ### Selected work
 | Project | What it is | Built with |
 |---|---|---|
