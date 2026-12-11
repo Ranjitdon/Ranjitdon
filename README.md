@@ -9,7 +9,7 @@ and I graduated in Computer Engineering from PCCOE (2022–26).
 
 ### Highlights
 - 🏆 **Hackmatrix 2025, 1st place**: Eduease, a Google Classroom assistant with automated feedback and live MCQs
-- 🥉 **TECHFIESTA 2024, 3rd place** (Education domain, PICT Pune)
+- 🥉 **TECHFIESTA 2025, 3rd place** (Education domain, PICT Pune)
 - Hackmatrix 2024 finalist · PCCOE ACM / ACM-W technical team (2023–24)
 
 ### Publications (IEEE)
